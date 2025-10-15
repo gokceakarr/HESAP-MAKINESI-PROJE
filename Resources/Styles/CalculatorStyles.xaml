@@ -1,0 +1,37 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <Color x:Key="PageBackgroundColor">#202020</Color>
+    <Color x:Key="DisplayTextColor">#FFFFFF</Color>
+    <Color x:Key="NumberButtonColor">#333333</Color>
+    <Color x:Key="OperatorButtonColor">#505050</Color>
+    <Color x:Key="AccentButtonColor">#FF9500</Color>
+
+    <Style x:Key="DisplayLabelStyle" TargetType="Label">
+        <Setter Property="TextColor" Value="{StaticResource DisplayTextColor}"/>
+        <Setter Property="FontSize" Value="72"/>
+        <Setter Property="FontAttributes" Value="Bold"/>
+        <Setter Property="HorizontalTextAlignment" Value="End"/>
+        <Setter Property="VerticalOptions" Value="End"/>
+        <Setter Property="Padding" Value="20"/>
+    </Style>
+
+    <Style x:Key="BaseButtonStyle" TargetType="Button">
+        <Setter Property="FontSize" Value="28"/>
+        <Setter Property="CornerRadius" Value="20"/>
+        <Setter Property="TextColor" Value="{StaticResource DisplayTextColor}"/>
+    </Style>
+
+    <Style x:Key="NumberButtonStyle" TargetType="Button" BasedOn="{StaticResource BaseButtonStyle}">
+        <Setter Property="BackgroundColor" Value="{StaticResource NumberButtonColor}"/>
+    </Style>
+
+    <Style x:Key="OperatorButtonStyle" TargetType="Button" BasedOn="{StaticResource BaseButtonStyle}">
+        <Setter Property="BackgroundColor" Value="{StaticResource OperatorButtonColor}"/>
+    </Style>
+
+    <Style x:Key="AccentButtonStyle" TargetType="Button" BasedOn="{StaticResource BaseButtonStyle}">
+        <Setter Property="BackgroundColor" Value="{StaticResource AccentButtonColor}"/>
+    </Style>
+</ResourceDictionary>

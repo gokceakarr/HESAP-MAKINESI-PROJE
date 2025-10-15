@@ -1,0 +1,19 @@
+<Shell
+    x:Class="MauiHesapMakinesi.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:MauiHesapMakinesi.Views"
+    Shell.FlyoutBehavior="Disabled"
+    Title="Hesap Makinesi">
+
+    <TabBar>
+        <ShellContent
+            Title="Standart"
+            ContentTemplate="{DataTemplate views:StandardCalculatorPage}"
+            Route="StandardPage" />
+        <ShellContent
+            Title="Bilimsel"
+            ContentTemplate="{DataTemplate views:ScientificCalculatorPage}"
+            Route="ScientificPage" />
+    </TabBar>
+</Shell>
